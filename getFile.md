@@ -1,6 +1,6 @@
-### jSmart.prototype.getFile
+### Latte.prototype.getFile
 
-    jSmart.prototype.getFile = function(name) { ... }
+    Latte.prototype.getFile = function(name) { ... }
 
 name value of 'file' parameter in {fetch}
 

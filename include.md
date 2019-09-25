@@ -1,6 +1,6 @@
 {include} tags are used for including other templates in the current template. Any variables available in the current template are also available within the included template.
 
-* The value of the file attribute is passed to jSmart.prototype.getTemplate() method to get text of included template. 
+* The value of the file attribute is passed to Latte.prototype.getTemplate() method to get text of included template. 
 
 * Setting the optional assign attribute specifies the template variable that the output of {include} is assigned to, instead of being displayed. Similar to {assign}. 
 
@@ -40,20 +40,20 @@
 </tbody>
 </table>
 
-    <script id="included_tpl" type="text/x-jsmart-tmpl">
+    <script id="included_tpl" type="text/x-latte-tmpl">
         Hello from included!
     </script>
 
-    <script id="main_tpl" type="text/x-jsmart-tmpl">
+    <script id="main_tpl" type="text/x-latte-tmpl">
         This template includes another template
         {include file='included_tpl'}
     </script>
 
-    jSmart.prototype.getTemplate = function(name) {
+    Latte.prototype.getTemplate = function(name) {
         return document.getElementById(name).innerHTML;
     }
 
-    var t = new jSmart( document.getElementById('main_tpl').innerHTML );
+    var t = new Latte( document.getElementById('main_tpl').innerHTML );
     var res = t.fetch();
 
 Output:

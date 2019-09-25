@@ -11,7 +11,7 @@ Backslashes should be escaped e.g. \\s
 
 ***
 
-**Note:-** Although jSmart supplies this regex convenience modifier, it is usually better to apply regular expressions in JavaScript, either via custom functions or modifiers. Regular expressions are considered application code and are not part of presentation logic.</span>
+**Note:-** Although Latte supplies this regex convenience modifier, it is usually better to apply regular expressions in JavaScript, either via custom functions or modifiers. Regular expressions are considered application code and are not part of presentation logic.</span>
 
 ***
 

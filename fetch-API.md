@@ -2,5 +2,5 @@
 
 returns the template output
 
-    var tpl = new jSmart(document.getElementById('test_tpl').innerHTML);
+    var tpl = new Latte(document.getElementById('test_tpl').innerHTML);
     var res = tpl.fetch(data);

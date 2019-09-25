@@ -9,7 +9,7 @@ Register filters to operate on a templates.
 
 Applied to the template source before it gets compiled. They can be used to e.g. remove unwanted comments. Only global (prototype.registerFilter) 'pre' filters can be registered. 
 
-    jSmart.prototype.registerFilter('pre', function(s){ //only global 'pre' filters allowed
+    Latte.prototype.registerFilter('pre', function(s){ //only global 'pre' filters allowed
         return s.replace(/<!--.*-->/g,'');
     });
 
@@ -17,11 +17,11 @@ Applied to the template source before it gets compiled. They can be used to e.g.
 
 Applied to every variable, function, etc. in the template, unless a the nofilter flag is provided. Both global and local 'variable' filters can be registered.
 
-    jSmart.prototype.registerFilter('variable', function(s){   //global, for every instance of jSmart
+    Latte.prototype.registerFilter('variable', function(s){   //global, for every instance of Latte
         return s.toUpperCase();
     });
 
-    var t = new jSmart(...);
+    var t = new Latte(...);
     t.registerFilter('variable',function(s){  //for this instance only, applied AFTER all global filters    
         return s.replace(/BAR/,'BUH');
     }); 
@@ -42,12 +42,12 @@ output:
 
 Applied to the compiled output of the template. Both global and local 'post' filters can be registered.
 
-    jSmart.prototype.registerFilter('post', function(s){ //global, for every instance of jSmart
-        return s + '<p>Powered by jSmart</p>'
+    Latte.prototype.registerFilter('post', function(s){ //global, for every instance of Latte
+        return s + '<p>Powered by Latte</p>'
     });
 
-    var t = new jSmart(...);
+    var t = new Latte(...);
     t.registerFilter('post', function(s){  //for this instance only, applied AFTER all global filters
-        return s + 'jSmart is the best!'
+        return s + 'Latte is the best!'
     });
 

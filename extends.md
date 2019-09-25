@@ -1,7 +1,7 @@
 {extends} tags are used in child templates in template inheritance for extending parent templates. 
 
 * The {extends} tag must be on the first line of the template. 
-* If a child template extends a parent template with the {extends} tag it may contain only [{block}](https://github.com/umakantp/jsmart/wiki/block) tags. Any other template content is ignored.
+* If a child template extends a parent template with the {extends} tag it may contain only [{block}](https://github.com/pfaciana/latte-js/wiki/block) tags. Any other template content is ignored.
 
 <table>
 <tbody>
@@ -21,5 +21,5 @@
 </table>
 
 
-see also [Template inheritance(extending) and overriding](https://github.com/umakantp/jsmart/wiki/Template-Inhertiance)  and [{block}](https://github.com/umakantp/jsmart/wiki/block)
+see also [Template inheritance(extending) and overriding](https://github.com/pfaciana/latte-js/wiki/Template-Inhertiance)  and [{block}](https://github.com/pfaciana/latte-js/wiki/block)
 

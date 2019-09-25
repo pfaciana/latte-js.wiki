@@ -66,4 +66,4 @@ output:
     <h3>Title is "child page"</h3>
     <h4>The "Title" is "child page"</h4>
 
-see also [Template inheritance (extending) and overriding](https://github.com/umakantp/jsmart/wiki/Template-Inheritance), [{extends}](https://github.com/umakantp/jsmart/wiki/extends), [jSmart.prototype.getTemplate](https://github.com/umakantp/jsmart/wiki/getTemplate)
+see also [Template inheritance (extending) and overriding](https://github.com/pfaciana/latte-js/wiki/Template-Inheritance), [{extends}](https://github.com/pfaciana/latte-js/wiki/extends), [Latte.prototype.getTemplate](https://github.com/pfaciana/latte-js/wiki/getTemplate)

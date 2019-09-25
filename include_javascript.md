@@ -13,7 +13,7 @@ Loads and executes javascript code at run-time.
 <td>file</td>
 <td>Yes</td>
 <td>n/a</td>
-<td>The value of the file attribute is passed to jSmart.prototype.getJavascript() method to get code to execute.</td>
+<td>The value of the file attribute is passed to Latte.prototype.getJavascript() method to get code to execute.</td>
 </tr>
 <tr>
 <td>once</td>
@@ -30,5 +30,5 @@ Loads and executes javascript code at run-time.
 </tbody>
 </table>
 
-see also [jSmart.prototype.getJavascript](https://github.com/umakantp/jsmart/wiki/getJavaScript)
+see also [Latte.prototype.getJavascript](https://github.com/pfaciana/latte-js/wiki/getJavaScript)
 

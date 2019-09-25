@@ -12,7 +12,7 @@
 <td>file</td>
 <td>Yes</td>
 <td>n/a</td>
-<td>The value of the file attribute is passed to jSmart.prototype.getConfig() method to get configuration file text.</td>
+<td>The value of the file attribute is passed to Latte.prototype.getConfig() method to get configuration file text.</td>
 </tr>
 <tr>
 <td>section</td>
@@ -23,4 +23,4 @@
 </tbody>
 </table>
 
-see also [jSmart.prototype.getConfig()](https://github.com/umakantp/jsmart/wiki/getConfig)
+see also [Latte.prototype.getConfig()](https://github.com/pfaciana/latte-js/wiki/getConfig)

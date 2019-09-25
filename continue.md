@@ -1,4 +1,4 @@
-continue} leaves the current iteration and begins with the next iteration. It may be inside [{foreach}](https://github.com/umakantp/jsmart/wiki/foreach), [{section}](https://github.com/umakantp/jsmart/wiki/section), [{for}](https://github.com/umakantp/jsmart/wiki/for) and {while} tags.
+continue} leaves the current iteration and begins with the next iteration. It may be inside [{foreach}](https://github.com/pfaciana/latte-js/wiki/foreach), [{section}](https://github.com/pfaciana/latte-js/wiki/section), [{for}](https://github.com/pfaciana/latte-js/wiki/for) and {while} tags.
 
     {$colors = [white=>'#FFF', black=>'#000', blue=>'#00F', green=>'#0F0', red=>'#F00']}
 

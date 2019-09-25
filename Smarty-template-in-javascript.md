@@ -4,17 +4,17 @@ Suppose you have a PHP Smarty application and you want to move some part of it o
 
 Use Smarty [{fetch}](http://www.smarty.net/docs/en/language.function.fetch.tpl) function to get the contents of a template **without parsing** and put them on a page inside a
 
-    <script type="text/x-jsmart-tmpl">
+    <script type="text/x-latte-tmpl">
 
 with unique id.
 
-    <script type="text/x-jsmart-tmpl" id='myTemplate'>
+    <script type="text/x-latte-tmpl" id='myTemplate'>
         {fetch file="path/to/templates/myTemplate.tpl"}
     </script>
 
 Now you can get the template's content through document.getElementById('myTemplate').innerHTML;
 
-    var myTpl = new jSmart( document.getElementById('myTemplate').innerHTML );
+    var myTpl = new Latte( document.getElementById('myTemplate').innerHTML );
 
     var res = tpl.fetch( {} );
 

@@ -1,6 +1,6 @@
-### jSmart.prototype.registerPlugin() API method
+### Latte.prototype.registerPlugin() API method
 
-    void jSmart.prototype.registerPlugin(type, name, callback)
+    void Latte.prototype.registerPlugin(type, name, callback)
 
 This method registers functions or methods defined in your script as plugin. It uses the following parameters:
 
@@ -8,4 +8,4 @@ This method registers functions or methods defined in your script as plugin. It 
 * name defines the name of the plugin.
 * callback defines the JavaScript callback function 
 
-See [Extending jSmart With Plugins for examples](https://github.com/umakantp/jsmart/wiki/Create-Plugin)
+See [Extending Latte With Plugins for examples](https://github.com/pfaciana/latte-js/wiki/Create-Plugin)

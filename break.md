@@ -1,4 +1,4 @@
-{break} aborts the iteration. It may be inside [{foreach}](https://github.com/umakantp/jsmart/wiki/foreach), [{section}](https://github.com/umakantp/jsmart/wiki/section), [{for}](https://github.com/umakantp/jsmart/wiki/for) and {while} tags. 
+{break} aborts the iteration. It may be inside [{foreach}](https://github.com/pfaciana/latte-js/wiki/foreach), [{section}](https://github.com/pfaciana/latte-js/wiki/section), [{for}](https://github.com/pfaciana/latte-js/wiki/for) and {while} tags. 
 
     {$colors = [black=>'#000', blue=>'#00F', green=>'#0F0', red=>'#F00', white=>'#FFF']}
 

@@ -1,4 +1,4 @@
-_unescape _is used to decode _entity_, _html_ and _htmlall_. It counters the effects of the [escape modifier](https://github.com/umakantp/jsmart/wiki/escape) for the given types.
+_unescape _is used to decode _entity_, _html_ and _htmlall_. It counters the effects of the [escape modifier](https://github.com/pfaciana/latte-js/wiki/escape) for the given types.
 
 This modifier for some formats may use JavaScript ports of PHP functions [htmlspecialchars()](http://docs.php.net/manual/en/function.sprintf.php), [htmlentities](http://docs.php.net/manual/en/function.htmlentities.php), [rawurlencode](http://docs.php.net/manual/en/function.rawurlencode.php) You can find them at [phpjs.org](http://phpjs.org)
 

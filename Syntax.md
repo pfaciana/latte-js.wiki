@@ -16,7 +16,7 @@ Output =>
     bar
     GAR
 
-see also [modifiers](https://github.com/umakantp/jsmart/wiki/Modifiers)
+see also [modifiers](https://github.com/pfaciana/latte-js/wiki/Modifiers)
 
 ### Objects and arrays
 ```smarty
@@ -87,7 +87,7 @@ Any Javascript function can be called
 ```js
 function hello(to) { return 'Hello '+to; }
 
-(new jSmart(...)).fetch({ 
+(new Latte(...)).fetch({ 
     helloAgain: function(to){ return hello(to) + ' again'; } 
 });
 ```
@@ -103,7 +103,7 @@ output =>
      Hello World
      Hello world again
 
-see also [function](https://github.com/umakantp/jsmart/wiki/function)
+see also [function](https://github.com/pfaciana/latte-js/wiki/function)
 
 ### Javascript objects
 ```js
@@ -119,7 +119,7 @@ Person.prototype.getName = function(nameType) {
     return nameType=='last' ? this.name.last : this.name.first;
 }
 
-(new jSmart(...)).fetch({ 
+(new Latte(...)).fetch({ 
     human: new Person()
 });
 ```
@@ -171,11 +171,11 @@ Operators in order of precedence, with the highest-precedence ones at the top.
     smth else
 {/if}
 ```
-see also [if](https://github.com/umakantp/jsmart/wiki/if)
+see also [if](https://github.com/pfaciana/latte-js/wiki/if)
 
 ### Iterate over arrays and objects
 
-### [{foreach}](https://github.com/umakantp/jsmart/wiki/foreach)
+### [{foreach}](https://github.com/pfaciana/latte-js/wiki/foreach)
 ```smarty
 {$colors = [red=>'#f00', green=>'#0f0', blue=>'#00f']}
 
@@ -192,7 +192,7 @@ output =>
 <p style='color:#00f'>2: blue</p>
 ```
 
-### [{section}](https://github.com/umakantp/jsmart/wiki/section)
+### [{section}](https://github.com/pfaciana/latte-js/wiki/section)
 ```smarty
 {$colorNames = [red,green,blue]}
 {$colorCodes = ['#f00','#0f0','#00f']}
@@ -210,7 +210,7 @@ output =>
 <p style='color:#00f'>2: blue</p>
 ```
 
-### [{for}](https://github.com/umakantp/jsmart/wiki/for)
+### [{for}](https://github.com/pfaciana/latte-js/wiki/for)
 ```smarty
 {for $i=0 to $colorNames|count-1}
     <p style='color:{$colorCodes[$i]}'>{$i}: {$colorNames[$i]}</p>
@@ -235,7 +235,7 @@ output =>
 <p style='color:#0f0'>1: green</p>
 <p style='color:#f00'>0: red</p>
 ```
-see also break, [continue](https://github.com/umakantp/jsmart/wiki/continue)
+see also break, [continue](https://github.com/pfaciana/latte-js/wiki/continue)
 
 ### Escape HTML
 ```smarty
@@ -248,7 +248,7 @@ output =>
 ```html
 &lt;b&gt;bar&lt;/b&gt;
 ```
-see also [escape_html](https://github.com/umakantp/jsmart/wiki/escape_html)
+see also [escape_html](https://github.com/pfaciana/latte-js/wiki/escape_html)
 
 ### Filters
 ```smarty
@@ -266,7 +266,7 @@ output =>
     2: B_A_R
     3: b a r
 
-see also [addDefaultModifier](https://github.com/umakantp/jsmart/wiki/addDefaultModifier), [registerFilter](https://github.com/umakantp/jsmart/wiki/registerFilter)
+see also [addDefaultModifier](https://github.com/pfaciana/latte-js/wiki/addDefaultModifier), [registerFilter](https://github.com/pfaciana/latte-js/wiki/registerFilter)
 
 ### Template inclusion
 
@@ -284,7 +284,7 @@ output =>
 ```smarty
 this is included
 ```
-see also [Include Templates](https://github.com/umakantp/jsmart/wiki/Include Templates), [include](https://github.com/umakantp/jsmart/wiki/include), [getTemplate](https://github.com/umakantp/jsmart/wiki/getTemplate)
+see also [Include Templates](https://github.com/pfaciana/latte-js/wiki/Include Templates), [include](https://github.com/pfaciana/latte-js/wiki/include), [getTemplate](https://github.com/pfaciana/latte-js/wiki/getTemplate)
 
 ### Template inheritance and overriding
 
@@ -301,13 +301,13 @@ output =>
 
     Hello from child!
 
-see also [Template inheritance](https://github.com/umakantp/jsmart/wiki/Template inheritance), [extends](https://github.com/umakantp/jsmart/wiki/extends), [block](https://github.com/umakantp/jsmart/wiki/block), [getTemplate](https://github.com/umakantp/jsmart/wiki/getTemplate)
+see also [Template inheritance](https://github.com/pfaciana/latte-js/wiki/Template inheritance), [extends](https://github.com/pfaciana/latte-js/wiki/extends), [block](https://github.com/pfaciana/latte-js/wiki/block), [getTemplate](https://github.com/pfaciana/latte-js/wiki/getTemplate)
 
 ### Default delimiters
 ```js
-jSmart.prototype.auto_literal = false;
-jSmart.prototype.left_delimiter = '<%=';
-jSmart.prototype.right_delimiter = '%>';
+Latte.prototype.auto_literal = false;
+Latte.prototype.left_delimiter = '<%=';
+Latte.prototype.right_delimiter = '%>';
 ```
 in template =>
 
@@ -318,4 +318,4 @@ output =>
 
     foo = bar
 
-see also [left_right_delimiter](https://github.com/umakantp/jsmart/wiki/left_right_delimiter), [auto_literal](https://github.com/umakantp/jsmart/wiki/auto_literal)
+see also [left_right_delimiter](https://github.com/pfaciana/latte-js/wiki/left_right_delimiter), [auto_literal](https://github.com/pfaciana/latte-js/wiki/auto_literal)

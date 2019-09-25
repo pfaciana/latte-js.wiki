@@ -6,7 +6,7 @@ You can inherit the contents of one template to another (like extending a class)
 
 Parent template :
 
-    <script id="parent_tpl" type="text/x-jsmart-tmpl">
+    <script id="parent_tpl" type="text/x-latte-tmpl">
         <h1> Hello from {block name="hello"}parent{/block}! </h1>
         <hr>
         {block 'hello_again'}{/block}
@@ -14,7 +14,7 @@ Parent template :
 
 Child template :
 
-    <script id="child_tpl" type="text/x-jsmart-tmpl">
+    <script id="child_tpl" type="text/x-latte-tmpl">
         {extends file="parent_tpl"} 
 
         {block name="hello"}child{/block}
@@ -22,7 +22,7 @@ Child template :
 
 Grand child template :
 
-    <script id="grandchild_tpl" type="text/x-jsmart-tmpl">
+    <script id="grandchild_tpl" type="text/x-latte-tmpl">
         {extends file="child_tpl"} 
 
         {block name="hello"}grandchild{/block}
@@ -31,11 +31,11 @@ Grand child template :
 
 In JavaScript :
 
-    jSmart.prototype.getTemplate = function(name) {
+    Latte.prototype.getTemplate = function(name) {
         return document.getElementById(name).innerHTML;
     }
 
-    var tpl = new jSmart( document.getElementById('grandchild_tpl').innerHTML );
+    var tpl = new Latte( document.getElementById('grandchild_tpl').innerHTML );
     var res = tpl.fetch();
     document.write( res );
 
@@ -45,4 +45,4 @@ Output:
     <hr>
     Hello again!
 
-see also [Template Inheritance in PHP Smarty documentation](http://www.smarty.net/inheritance), [{extends}](https://github.com/umakantp/jsmart/wiki/extends), [{block](https://github.com/umakantp/jsmart/wiki/block) 
+see also [Template Inheritance in PHP Smarty documentation](http://www.smarty.net/inheritance), [{extends}](https://github.com/pfaciana/latte-js/wiki/extends), [{block](https://github.com/pfaciana/latte-js/wiki/block) 

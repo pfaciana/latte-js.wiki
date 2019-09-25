@@ -56,4 +56,4 @@ output :
     a b c 
     array is empty
 
-see also [foreach](https://github.com/umakantp/jsmart/wiki/foreach), [section](https://github.com/umakantp/jsmart/wiki/section), while 
+see also [foreach](https://github.com/pfaciana/latte-js/wiki/foreach), [section](https://github.com/pfaciana/latte-js/wiki/section), while 

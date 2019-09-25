@@ -1,6 +1,6 @@
 ### How to load templates from separate external files
 
-For PHP Smarty applications see [How to use Smarty template in Javascript](https://github.com/umakantp/jsmart/wiki/Smarty-template-in-javascript).
+For PHP Smarty applications see [How to use Smarty template in Javascript](https://github.com/pfaciana/latte-js/wiki/Smarty-template-in-javascript).
 
 If your application is pure HTML and doesn't use any of the server side script languages (like PHP) or Apache Server Side Includes, there are still several ways to keep your templates in separate external files and load them dynamically.
 
@@ -18,7 +18,7 @@ _main.html file_
     $.get(
         'path/to/templates/my.tpl.html',
         function(tplText) { 
-            var t = new jSmart(tplText);
+            var t = new Latte(tplText);
             document.write( t.fetch({greeting:'Hello',name:'world'}) ); 
         }
     );
@@ -33,7 +33,7 @@ _my.tpl.html file_
 <html>
 <body>
 
-<script id="myTpl" type="text/x-jsmart-tmpl"> 
+<script id="myTpl" type="text/x-latte-tmpl"> 
     {$greeting}, {$name}!
 </script>
 
@@ -46,7 +46,7 @@ _main.html file_
 <iframe src='path/to/templates/my.tpl.html' style='display:none;' onload='onTplLoad(this)'></iframe>
 <script>
 function onTplLoad(iframe) {
-    var t = new jSmart( $(iframe).contents().find('#myTpl').html() );
+    var t = new Latte( $(iframe).contents().find('#myTpl').html() );
     document.write( t.fetch({greeting:'Hello',name:'world'}) );
 }
 </script>

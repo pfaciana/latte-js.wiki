@@ -1,6 +1,6 @@
 {fetch} is used to retrieve files from the local file system, http, or ftp and display the contents.
 
-The value of the file attribute is passed to [jSmart.prototype.getFile()](https://github.com/umakantp/jsmart/wiki/getFile) method to get contents of included template. It is up to jSmart user to override this method and provide file's text. 
+The value of the file attribute is passed to [Latte.prototype.getFile()](https://github.com/pfaciana/latte-js/wiki/getFile) method to get contents of included template. It is up to Latte user to override this method and provide file's text. 
 
 <table>
 <tbody>

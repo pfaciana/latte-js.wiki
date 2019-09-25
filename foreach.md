@@ -61,4 +61,4 @@ output :
 num of colors: 5
 ```
 
-see also [{for}](https://github.com/umakantp/jsmart/wiki/for), [{section}](https://github.com/umakantp/jsmart/wiki/section), {while}, [{continue}](https://github.com/umakantp/jsmart/wiki/continue), [{break}](https://github.com/umakantp/jsmart/wiki/break), [{foreach} in PHP Smarty documentation](http://www.smarty.net/docs/en/language.function.foreach.tpl)
+see also [{for}](https://github.com/pfaciana/latte-js/wiki/for), [{section}](https://github.com/pfaciana/latte-js/wiki/section), {while}, [{continue}](https://github.com/pfaciana/latte-js/wiki/continue), [{break}](https://github.com/pfaciana/latte-js/wiki/break), [{foreach} in PHP Smarty documentation](http://www.smarty.net/docs/en/language.function.foreach.tpl)
